@@ -6,7 +6,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REQUIRED_IDS = ["about", "research", "publications", "service", "experience"]
+REQUIRED_IDS = ["about", "research", "publications", "service", "education"]
 REQUIRED_LINKS = [
     "mailto:mathaimadelyn@gmail.com",
     "https://github.com/mathaim",
